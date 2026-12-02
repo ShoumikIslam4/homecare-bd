@@ -1,0 +1,2 @@
+export const metadata = { title: "About Us — HomeCare BD" };
+export default function Page() { return (<div className="max-w-4xl mx-auto px-4 py-12"><h1 className="text-3xl font-bold">About Us</h1><div className="prose mt-6 space-y-4 text-slate-600"><p>HomeCare BD connects customers across Bangladesh with verified, professional home service providers — for AC, plumbing, electrical work, cleaning, painting and more.</p><p>Every provider is checked by our team before their first job. Prices are clear, bookings are tracked, and you pay when you are happy.</p></div></div>); }

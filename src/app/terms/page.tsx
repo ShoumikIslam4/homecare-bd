@@ -1,0 +1,2 @@
+export const metadata = { title: "Terms & Conditions — HomeCare BD" };
+export default function Page() { return (<div className="max-w-4xl mx-auto px-4 py-12"><h1 className="text-3xl font-bold">Terms & Conditions</h1><div className="prose mt-6 space-y-4 text-slate-600"><p>By booking on HomeCare BD you agree to provide accurate address details and to pay the confirmed total. Providers arrive at the booked time slot.</p><p>Cancellations are free while a booking is pending. Once a provider has accepted, our cancellation policy applies.</p></div></div>); }

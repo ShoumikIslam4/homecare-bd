@@ -1,0 +1,2 @@
+export const metadata = { title: "Privacy Policy — HomeCare BD" };
+export default function Page() { return (<div className="max-w-4xl mx-auto px-4 py-12"><h1 className="text-3xl font-bold">Privacy Policy</h1><div className="prose mt-6 space-y-4 text-slate-600"><p>We collect only what we need to run your bookings: your name, phone, email and addresses. We never sell your data and never store card details.</p><p>Contact us at hello@homecarebd.com to request a copy or deletion of your data.</p></div></div>); }
